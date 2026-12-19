@@ -69,7 +69,7 @@ core_cs:
   - Computer Networks
 
 problem_solving:
-  solved: 1500+
+  solved: 150+
   platforms:
     - LeetCode
 
